@@ -1,0 +1,930 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ecommerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Header -->
+<header class="container-fluid px-0 store-top-header">
+  <div class="container">
+    <div class="store-header-inner">
+
+      <div class="store-logo">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>ShopStore</span>
+      </div>
+
+      <i class="fa-solid fa-location-dot store-location"></i>
+
+      <button class="store-category-btn">
+        <i class="fa-solid fa-bars"></i>
+        <span>Categories</span>
+      </button>
+
+      <div class="store-search">
+        <input type="text" placeholder="Search for products, categories or brands...">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <div class="store-actions">
+        <div class="store-action-item">
+          <i class="fa-regular fa-user"></i>
+          <span>Account</span>
+        </div>
+
+        <div class="store-action-item">
+          <i class="fa-regular fa-heart"></i>
+          <span class="store-count">0</span>
+          <span>Wishlist</span>
+        </div>
+
+        <div class="store-action-item">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="store-count">0</span>
+          <span>Your Cart</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- Navbar -->
+<nav class="container-fluid px-0 store-nav-section">
+  <div class="container">
+    <div class="store-nav-inner">
+
+      <ul class="store-main-menu">
+        <li>Home <i class="fa-solid fa-chevron-down"></i></li>
+        <li>Shop <i class="fa-solid fa-chevron-down"></i></li>
+        <li>Fruits & Vegetables</li>
+        <li>Beverages</li>
+        <li>Blog</li>
+        <li>Contact</li>
+      </ul>
+
+      <ul class="store-right-menu">
+        <li>Trending Products <i class="fa-solid fa-chevron-down"></i></li>
+        <li class="almost-finished">
+          Almost Finished
+          <span>SALE</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Service Info Section -->
+<section class="container-fluid px-0 service-info-section">
+  <div class="container">
+    <div class="row align-items-center g-3">
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="service-info-box">
+          <img src="images/SVG 1.png" class="service-info-icon" alt="">
+          <div class="service-info-content">
+            <h6 class="service-info-title">Payment only online</h6>
+            <p class="service-info-text">
+              Tasigförsamhet beteendedesign. Mobile checkout. Ylig kärrtorpa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="service-info-box">
+          <img src="images/SVG 2.png" class="service-info-icon" alt="">
+          <div class="service-info-content">
+            <h6 class="service-info-title">New stocks and sales</h6>
+            <p class="service-info-text">
+              Tasigförsamhet beteendedesign. Mobile checkout. Ylig kärrtorpa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="service-info-box">
+          <img src="images/SVG 3.png" class="service-info-icon" alt="">
+          <div class="service-info-content">
+            <h6 class="service-info-title">Quality assurance</h6>
+            <p class="service-info-text">
+              Tasigförsamhet beteendedesign. Mobile checkout. Ylig kärrtorpa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="service-info-box">
+          <img src="images/SVG 4.png" class="service-info-icon" alt="">
+          <div class="service-info-content">
+            <h6 class="service-info-title">Delivery from 1 hour</h6>
+            <p class="service-info-text">
+              Tasigförsamhet beteendedesign. Mobile checkout. Ylig kärrtorpa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="container-fluid">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-8 col-sm-8 col-12"><img src="images/purple card.png" alt="purple card"
+                        class="img-fluid w-100 rounded"></div>
+                <div class="col-lg-4 col-sm-4 col-12"><img src="images/blue card.png" alt="blue card"
+                        class="img-fluid w-100 rounded"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6 col-sm-6 col-12"><img src="images/orange card.png" alt="orange card"
+                        class="img-fluid w-100 rounded"></div>
+                <div class="col-lg-6 col-sm-6 col-12"><img src="images/yellow card.png" alt="yellow card"
+                        class="img-fluid w-100 rounded"></div>
+            </div>
+        </div>
+    </section>
+     <section class="container-fluid py-4">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-start align-items-md-center gap-3 mb-2">
+                <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-1 gap-md-3">
+                    <h4 class=" mb-2 fw-bold">New Arrivals</h4>
+                    <p class=" mb-2 text-muted small">Some of the new products arriving this week</p>
+                </div>
+                <a href="#" class="mb-2 btn view-btn rounded-pill px-3 py-2 small fw-semibold">View all <i
+                        class="fa-solid fa-arrow-right ms-2"></i> </a>
+            </div>
+            
+                <div class="row g-3 mb-4">
+
+                <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/rising.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Great Value Rising Crust Frozen Pizza, Supreme
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$11.77</span>
+                            <span class="old-price">$14.77</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/margherita.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            California Pizza Kitchen Margherita, Crispy Thin
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$2.50</span>
+                            <span class="old-price">$4.50</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/bagels.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Thomas’ Everything Bagels –20oz_6ct
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$1.75</span>
+                            <span class="old-price">$2.75</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/baguettes.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Take And Bake Baguettes –14oz_2ct
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$18.89</span>
+                            <span class="old-price">$21.19</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/sweet earth.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Sweet Earth Gluten Free Vegan Frozen Cacio
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$0.99</span>
+                            <span class="old-price">$1.99</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/artesano.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                           Sara Lee Artesano Sausage Rolls – 15oz
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$8.99</span>
+                            <span class="old-price">$9.99</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+            </div>
+           
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4 col-sm-4 col-12"><img src="images/peach card.png" alt="peach card" class="img-fluid"></div>
+                <div class="col-lg-4 col-sm-4 col-12"><img src="images/mustard card.png" alt="mustard card" class="img-fluid">
+                </div>
+                <div class="col-lg-4 col-sm-4 col-12"><img src="images/pink card.png" alt="pink card" class="img-fluid"></div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-start align-items-md-center gap-3 mb-2">
+                <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-1 gap-md-3">
+                    <h4 class=" mb-3 fw-bold">Popular Companies</h4>
+                    <p class=" mb-3 text-muted small">Some of the new products arriving this week</p>
+                </div>
+                <a href="#" class="mb-3 btn view-btn rounded-pill px-3 py-2 small fw-semibold">View all <i
+                        class="fa-solid fa-arrow-right ms-2"></i> </a>
+            </div>
+        </div>
+       
+    </section>
+    <section class="container-fluid">
+        <div class="container mb-4">
+            <div class="row g-0">
+                <div class="col-lg-3 col-sm-6 col-6">
+                    <div class="feature-cards card-1">
+                    <div class="feature-card d-flex">
+                        <div><img class="home-icon" src="images/home icon.png" alt="icon"></div>
+                        <div class="feature-content">
+                            <h6 class="feature-title">Machic</h6>
+                            <span>Feature</span>
+                            <div class="feature-rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="feature-text">
+                        <p>Good products can only be found at good stores</p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-6">
+                    <div class="feature-cards card-2">
+                    <div class="feature-card d-flex">
+                        <div><img class="home-icon"  src="images/home icon.png" alt="icon" ></div>
+                        <div class="feature-content">
+                            <h6 class="feature-title">Machic</h6>
+                            <span>Feature</span>
+                            <div class="feature-rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="feature-text">
+                        <p>Good products can only be found at good stores</p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-6">
+                    <div class="feature-cards card-3">
+                    <div class="feature-card d-flex">
+                        <div><img class="home-icon" src="images/home icon.png" alt="icon"></div>
+                        <div class="feature-content">
+                            <h6 class="feature-title">Machic</h6>
+                            <span>Feature</span>
+                            <div class="feature-rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="feature-text">
+                        <p>Good products can only be found at good stores</p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-6">
+                    <div class="feature-cards card-4">
+                    <div class="feature-card d-flex">
+                        <div><img class="home-icon" src="images/home icon.png" alt="icon"></div>
+                        <div class="feature-content">
+                            <h6 class="feature-title">Machic</h6>
+                            <span>Feature</span>
+                            <div class="feature-rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+                        </div>
+                    </div>
+                  
+                    <div class="feature-text">
+                        <p>Good products can only be found at good stores</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+           
+    </section>
+  
+    <section class="container-fluid">
+        <div class="container">
+            <div class="row mb-0">
+                <div class="col-12">
+                    <div class="offer-banner d-flex align-items-center">
+                        <div class="bg-color">
+                        <div class="second-bg"><img src="images/50.png" alt=""></div>
+                        <div class="offer-content">
+                            <h3>In store or online your health & safety is our top priority</h3>
+                            <p>
+                        The only supermarket that makes your life easier, makes you enjoy life and makes it better
+                    </p>
+                        </div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-start align-items-md-center gap-3 mb-2">
+                <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-1 gap-md-3">
+                    <h4 class=" mb-3 fw-bold">Best Sellers</h4>
+                    <p class=" mb-3 text-muted small">Don't miss this oppertunity at a special discount for this week</p>
+                </div>
+                <a href="#" class="mb-3 btn view-btn rounded-pill px-3 py-2 small fw-semibold">View all <i
+                        class="fa-solid fa-arrow-right ms-2"></i> </a>
+            </div>
+            </div>
+        </section>
+
+         <section class="container-fluid align-items-stretch">
+           
+            <div class="container">
+                <div class="row justify-content-center g-3 mb-5">
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div class="side-cards">
+                        <img src="images/ATC 1.png" class="img-fluid product-img-card img-1" alt="">
+                        <img src="images/ATC 2.png" class="img-fluid product-img-card img-2" alt="">
+                        <img src="images/ATC 3.png" class="img-fluid product-img-card img-3" alt="">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                        <div class="middle-card">
+                        <div class="big-card-cont">
+                          <img src="images/ATC 4.png" class="big-product-card" class="img-fluid big-product-card" alt="">
+                        </div>
+                        <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+                            <h6 class="product-title-card">
+                          Absolut Grapefruit Paloma Sparkling Vodka Cocktail –4pk_355ml
+                           </h6>
+
+                            <div class="price-card">
+                            <span class="sale-price-card">$9.98</span>
+                            </div>
+                            
+                            <p class="stock-text-card">Vivamus adipiscing nisl ut dolor dignissim semper. Nulla luctus
+                                             malesuada tincidunt. Class aptent taciti sociosqu ad litora
+                                             torquent Vivamus adipiscing nisl ut dolor dignissim semper.</p>
+                           <div class="stock-progress-card">
+      <div class="stock-line-card"></div>
+    </div>
+                              <p class="available-card">available only: <strong>29</strong></p>
+                            
+                              <button class="cart-btn">
+                               <i class="fa-solid fa-bag-shopping"></i>
+                                 <span>Add to Cart</span>
+                               </button>
+                             
+                              </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-12">
+                         <div class="side-cards">
+                          <img src="images/ATC 5.png" class="img-fluid product-img-card img-5" alt="">
+                          <img src="images/ATC 6.png" class="img-fluid product-img-card img-6" alt="">
+                         <img src="images/ATC 7.png" class="img-fluid product-img-card img-7" alt="">
+                            </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-start align-items-md-center gap-3 mt-2 mb-2">
+                <div class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-1 gap-md-3">
+                    <h4 class=" mb-3 fw-bold">Category Products</h4>
+                    <p class=" mb-3 text-muted small">Don't miss the current offers until the end of March</p>
+                </div>
+                <a href="#" class="mb-3 btn view-btn rounded-pill px-3 py-2 small fw-semibold">View all <i
+                        class="fa-solid fa-arrow-right ms-2"></i> </a>
+            </div>
+            </div>
+         </section>
+
+<section class="container-fluid">
+    <div class="container">
+<div class="row g-3">
+                <div class="col-lg-6 col-sm-6 col-12"><img src="images/Pink 2.png" alt="orange card"
+                        class="img-fluid w-100 rounded"></div>
+                <div class="col-lg-6 col-sm-6 col-12"><img src="images/yellow 2.png" alt="yellow card"
+                        class="img-fluid w-100 rounded"></div>
+            </div>
+
+            <div class="row g-3 mb-4 mt-3">
+
+                <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/pringles.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Great Value Rising Crust Frozen Pizza, Supreme
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$11.77</span>
+                            <span class="old-price">$14.77</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/margherita.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            California Pizza Kitchen Margherita, Crispy Thin
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$2.50</span>
+                            <span class="old-price">$4.50</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/bagels.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Thomas’ Everything Bagels –20oz_6ct
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$1.75</span>
+                            <span class="old-price">$2.75</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/baguettes.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Take And Bake Baguettes –14oz_2ct
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$18.89</span>
+                            <span class="old-price">$21.19</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/sweet earth.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                            Sweet Earth Gluten Free Vegan Frozen Cacio
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$0.99</span>
+                            <span class="old-price">$1.99</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-lg-2 col-sm-4 col-6 d-flex" >
+
+                    <div class="product-card">
+                        <img src="images/artesano.png" alt="" class="img-fluid product-img">
+
+                        <div class="product-content">
+
+                            <div class="rating">
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-solid fa-star"></i>
+                                   <i class="fa-regular fa-star"></i>
+                                   <span>3</span>
+                            </div>
+
+                            <h6 class="product-title">
+                           Sara Lee Artesano Sausage Rolls – 15oz
+                           </h6>
+
+                            <div class="price">
+                            <span class="sale-price">$8.99</span>
+                            <span class="old-price">$9.99</span>
+                            </div>
+                             <div class="stock-line-before"></div>
+                            <p class="stock-text">This product is about to run out</p>
+                             <div class="stock-line"></div>
+                              <p class="available">available only: <strong>97</strong></p>
+
+                        </div>
+                    </div>
+                    </div>
+            </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="shop-footer">
+    <div class="container">
+  <div class="footer-container">
+
+    <div class="footer-newsletter">
+      <div>
+        <h4>Join our newsletter for £10 offs</h4>
+        <p>Register now to get latest updates on promotions &<br> coupons.Don't worry, we not spam!</p>
+      </div>
+
+      <div class="newsletter-box">
+        <form class="newsletter-form">
+          <div class="newsletter-input">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" placeholder="Enter your email address">
+          </div>
+          <button type="submit">SEND</button>
+        </form>
+        <p>By subscribing you agree to our <span>Terms & Conditions</span> and <span>Privacy & Cookies Policy.</span></p>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="footer-links-row">
+
+      <div class="footer-col help-col">
+        <h6>Do You Need Help ?</h6>
+        <p>Autoseligen syr. Nick diarask fröbomba. Nör<br> antipol kynoda nymat. Pressa färmoska.</p>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-phone-volume"></i>
+          <div>
+            <span>Monday-Friday: 08am-9pm</span>
+            <h5>0 800 300-353</h5>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-regular fa-envelope"></i>
+          <div>
+            <span>Need help with your order?</span>
+            <p>info@example.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h6>Make Money with Us</h6>
+        <ul>
+          <li>Sell on Grogin</li>
+          <li>Sell Your Services on Grogin</li>
+          <li>Sell on Grogin Business</li>
+          <li>Sell Your Apps on Grogin</li>
+          <li>Become an Affiliate</li>
+          <li>Advertise Your Products</li>
+          <li>Sell-Publish with Us</li>
+          <li>Become an Blowwe Vendor</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6>Let Us Help You</h6>
+        <ul>
+          <li>Accessibility Statement</li>
+          <li>Your Orders</li>
+          <li>Returns & Replacements</li>
+          <li>Shipping Rates & Policies</li>
+          <li>Refund and Returns Policy</li>
+          <li>Privacy Policy</li>
+          <li>Terms and Conditions</li>
+          <li>Cookie Settings</li>
+          <li>Help Center</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6>Get to Know Us</h6>
+        <ul>
+          <li>Careers for Grogin</li>
+          <li>About Grogin</li>
+          <li>Investor Relations</li>
+          <li>Grogin Devices</li>
+          <li>Customer reviews</li>
+          <li>Social Responsibility</li>
+          <li>Store Locations</li>
+        </ul>
+      </div>
+
+      <div class="footer-col app-col">
+        <h6>Download our app</h6>
+
+        <div class="app-row">
+          <img src="images/google play.png" alt="">
+          <p>Download App Get<br>*10% Discount</p>
+        </div>
+
+        <div class="app-row">
+          <img src="images/app store.png" alt="">
+          <p>Download App Get<br>*20% Discount</p>
+        </div>
+
+        <h6 class="social-title">Follow us on social media:</h6>
+
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      <div>
+        <p>Copyright 2025 © eCommerce WooCommerce WordPress Theme. All right reserved. Powered by <span>BlackRise Themes.</span></p>
+         <div class="payment-icons">
+          <div><img src="images/visa.png" alt=""></div>
+          <div><img src="images/mastercard.png" alt=""></div>
+          <div><img src="images/paypal.png" alt=""></div>
+          <div><img src="images/skrill.png" alt=""></div>
+          <div><img src="images/klarna.png" alt=""></div>
+        </div>
+      </div>
+
+      <ul>
+        <li>Terms and Conditions</li>
+        <li>Privacy Policy</li>
+        <li>Order Tracking</li>
+      </ul>
+    </div>
+
+  </div>
+  </div>
+</footer> 
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+
+</html> 
